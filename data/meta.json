@@ -1,0 +1,17 @@
+{
+  "sourceDumpDate": "2026-07-01",
+  "generatedAt": "2026-07-25T15:44:07.531Z",
+  "itemCount": 3237,
+  "defaultScopeCount": 2812,
+  "scopeCounts": {
+    "cat": 2485,
+    "wearable": 401,
+    "scenery": 24,
+    "name": 327
+  },
+  "ambiguousImages": 60,
+  "sourceRowCount": 73712,
+  "sourceUrl": "https://cdn.itemdb.com.br/dumps/items.sql.gz",
+  "dumpEtag": "W/\"adb74338a1a74afe920bfafe3af9fde8\"",
+  "attribution": "Item data from itemdb.com.br, used under MPL-2.0."
+}
